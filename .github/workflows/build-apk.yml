@@ -17,7 +17,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Extract optimized project
-        run: unzip -o "广东事业单位2027备考助手_V3.0.1_完整工程.zip" -d .
+        run: unzip -o "广东事业单位2027备考助手_V3.1.0_完整工程.zip" -d .
 
       - name: Set up JDK
         uses: actions/setup-java@v4
